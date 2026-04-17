@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+header {
+    color: white;
+    padding: 5px 10px;
+    background-color: blue;
+}
+
+.container {
+    display: flex;
+    gap: 10px;
+    height: calc(100vh - 100px);
+    margin: 10px 0 ;
+}
+
+aside {
+    color: white;
+    background-color: green;
+    width: 25%;
+    padding: 5px 10px;
+}
+
+main {
+    width: 75%;
+    color: white;
+    background-color: red;
+    padding: 5px 10px;
+}
+
+footer {
+    background-color: purple;
+    color: white;
+    padding: 5px 10px;
+}
